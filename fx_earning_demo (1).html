@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FX Earning — Account & Admin Demo</title>
+<style>
+:root{--bg:#0b1220;--panel:#121d31;--panel2:#172640;--text:#eef4ff;--muted:#9fb0c9;--accent:#35d39a;--line:#263650}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#0b1220,#101c30);color:var(--text);font:15px system-ui,Arial,sans-serif}.wrap{max-width:1050px;margin:auto;padding:20px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}.brand{font-weight:850;font-size:22px}.brand span{color:var(--accent)}.pill{border:1px solid #2d765e;color:#8df0c8;border-radius:99px;padding:6px 11px;font-size:12px}
+.hero,.card{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:18px}.hero{background:linear-gradient(120deg,#172b45,#142137);padding:24px;margin-bottom:14px}h1{font-size:clamp(26px,5vw,36px);margin:0 0 8px}h2{margin:0 0 12px}.muted,.small{color:var(--muted)}.small{font-size:12px}.btn{background:var(--accent);color:#062116;border:0;border-radius:10px;padding:10px 14px;font-weight:750;cursor:pointer}.btn.alt{background:#223652;color:var(--text);border:1px solid #355071}.btn:disabled{opacity:.5;cursor:not-allowed}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.tab{background:#182943;border:1px solid var(--line);color:var(--text);padding:9px 12px;border-radius:10px;cursor:pointer}.tab.active{background:#1c5b48;border-color:#278b68}
+section{display:none}section.active{display:block}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}.stat{font-size:25px;font-weight:800;margin-top:7px}.label{font-size:13px;color:var(--muted)}
+input{width:100%;padding:11px;border-radius:9px;background:#0b1628;color:var(--text);border:1px solid #344760;margin:6px 0 12px}label{display:block;font-size:13px;color:var(--muted)}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.notice{background:#2a2416;border:1px solid #75602a;color:#ffe7a5;padding:12px;border-radius:11px;margin:13px 0;font-size:13px;line-height:1.5}.ok{color:#8df0c8}.task{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}.task:last-child{border:0}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:10px 6px;border-bottom:1px solid var(--line);font-size:13px}th{color:var(--muted)}footer{padding:20px 0;color:var(--muted);font-size:12px}
+@media(max-width:650px){.grid{grid-template-columns:1fr 1fr}.wrap{padding:13px}td,th{font-size:12px;padding:8px 3px}}
+</style>
+</head>
+<body><div class="wrap">
+<header class="top"><div class="brand">FX <span>EARNING</span></div><div class="pill">PRIVATE BUILD PREVIEW</div></header>
+<div class="hero"><h1>Welcome to FX Earning</h1><p class="muted">A transparent task-and-rewards platform concept. The site owner controls tasks, member reviews and reward rules through the admin area.</p></div>
+<nav class="tabs">
+<button class="tab active" data-id="home" onclick="tab('home')">Overview</button>
+<button class="tab" data-id="register" onclick="tab('register')">Register preview</button>
+<button class="tab" data-id="login" onclick="tab('login')">Login preview</button>
+<button class="tab" data-id="member" onclick="tab('member')">Member dashboard</button>
+<button class="tab" data-id="admin" onclick="tab('admin')">Admin panel</button>
+</nav>
+<section id="home" class="active"><div class="grid">
+<div class="card"><div class="label">Member accounts</div><div class="stat">—</div><div class="small">Database not connected</div></div>
+<div class="card"><div class="label">Reward points</div><div class="stat">—</div><div class="small">No real balance yet</div></div>
+<div class="card"><div class="label">Payment requests</div><div class="stat">—</div><div class="small">Payments not enabled</div></div>
+</div><div class="card"><h2>Build status</h2><p class="muted">This version lays out the registration, login, member and admin screens. They are visual previews only; no personal data is sent or saved.</p><div class="row"><span class="ok">✓ Page layout</span><span class="ok">✓ Admin screen design</span><span>○ Secure backend pending</span></div></div></section>
+<section id="register"><div class="card"><h2>Create account — preview</h2><label>Full name</label><input placeholder="Your full name"><label>Email or phone</label><input placeholder="Email address or mobile number"><label>Password</label><input type="password" placeholder="Create a strong password"><label>Referral code (optional)</label><input placeholder="Referral code"><button class="btn" onclick="alert('Preview only. Secure registration will be connected after backend setup. No information was saved.')">Preview registration</button><p class="small">Do not enter real passwords or personal details here. This form is not connected to a secure account system.</p></div></section>
+<section id="login"><div class="card"><h2>Member login — preview</h2><label>Email or phone</label><input placeholder="Email or phone"><label>Password</label><input type="password" placeholder="Password"><button class="btn" onclick="alert('Preview only. Login is not connected yet.')">Preview login</button><p class="small">Real authentication will use secure server-side password hashing and account recovery.</p></div></section>
+<section id="member"><div class="grid"><div class="card"><div class="label">Points balance</div><div class="stat">0</div><div class="small">Demo only</div></div><div class="card"><div class="label">Tasks completed</div><div class="stat">0</div><div class="small">Demo only</div></div><div class="card"><div class="label">Referrals</div><div class="stat">0</div><div class="small">Demo only</div></div></div><div class="card"><h2>Member dashboard</h2><p class="muted">Members will see approved tasks, points ledger, referral link, support and eligible reward requests here.</p></div></section>
+<section id="admin"><div class="card"><h2>Owner admin panel</h2><p class="muted">Planned owner controls</p><table><tr><th>Control</th><th>Owner ability</th><th>Status</th></tr><tr><td>Members</td><td>Review / suspend accounts</td><td>Planned</td></tr><tr><td>Tasks</td><td>Create / edit / close tasks</td><td>Planned</td></tr><tr><td>Rewards</td><td>Set transparent points rules</td><td>Planned</td></tr><tr><td>Requests</td><td>Review eligible payouts</td><td>Planned</td></tr><tr><td>Audit log</td><td>Track admin actions</td><td>Planned</td></tr></table><div class="notice"><b>Security:</b> Your owner account will have full authorized control. Admin login must be protected on the server with strong authentication and role permissions. We will not put an admin password inside public website code.</div></div></section>
+<div class="notice"><b>Demo notice:</b> This is not a live earning service. No real accounts, cash balances, deposits or withdrawals exist. Do not collect deposits or promise guaranteed income. Before launch we must add a secure backend, database, privacy/terms pages, fraud controls and approved merchant payment integration.</div>
+<footer>© 2026 FX Earning · Account & Admin preview</footer>
+</div>
+<script>function tab(id){document.querySelectorAll('section').forEach(s=>s.classList.toggle('active',s.id===id));document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.id===id))}</script>
+</body></html>
