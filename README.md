@@ -1,2 +1,2 @@
-# fx-rewards-hub
+# Morning-rewards-hub
 FX Rewards Hub - Online Tasks and Rewards Platform
